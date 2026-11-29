@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Parisienne&family=Pinyon+Script&display=swap"><title>Rumo à Medicina</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Parisienne&family=Pinyon+Script&display=swap"><link rel="stylesheet" href="css/sync.css"><title>Rumo à Medicina</title>
 <style>
 :root{--bg:#F5F9E5;--card:#fffdf6;--tx:#3b2a26;--mu:#8a6a62;--p:#C63E4E;--l:#475B35;--bd:#ecd3c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17210f;--card:#263519;--tx:#F5F9E5;--mu:#c9b2a6;--bd:#3b4a2c}}
@@ -51,7 +51,7 @@ summary{cursor:pointer;margin-bottom:8px}details .bw{margin-bottom:8px}
 .pp{position:fixed;z-index:30;pointer-events:none;animation:pp .9s ease-out forwards}@keyframes pp{to{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
 .rise{position:fixed;bottom:-50px;z-index:0;opacity:.3;pointer-events:none;animation:rise linear infinite}@keyframes rise{to{transform:translateY(-115vh) rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style></head><body><div class="w" id="app"></div>
+</style></head><body><div id="rmauth" class="on"><div class="rmc"><h1>Rumo à Medicina</h1><p class="rmsub">Carregando…</p></div></div><div class="w" id="app"></div>
 <nav id="nav"></nav>
 <script>
 var S={};try{S=JSON.parse(localStorage.getItem("rm")||"{}")}catch(e){}
@@ -647,4 +647,7 @@ R();
 </script>
 <link rel="stylesheet" href="css/jardim.css">
 <script src="js/jardim.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/sync.js"></script>
 </body></html>
